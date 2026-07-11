@@ -1,8 +1,8 @@
-# ywanglab.github.io
+# ywanggeneticslab.github.io
 
 Website for the **Wang Lab** at The Ohio State University (Department of Biomedical Informatics,
 College of Medicine). A single-page static site — plain HTML/CSS/JS, no build step — served
-directly by GitHub Pages at <https://ywanglab.github.io/>.
+directly by GitHub Pages at <https://ywanggeneticslab.github.io/>.
 
 ## Editing
 
@@ -35,20 +35,12 @@ python -m http.server 8000
 
 Then open <http://localhost:8000>. (Or just open `index.html` in a browser.)
 
-## Publish (first-time GitHub setup)
+## Deploy (GitHub Pages)
 
 Because it's plain static HTML, GitHub Pages serves it directly — no Actions or Jekyll build.
-
-1. Under the GitHub account/organization named **`ywanglab`**, create a public repository named
-   exactly **`ywanglab.github.io`**.
-2. From this folder:
-   ```bash
-   git remote add origin https://github.com/ywanglab/ywanglab.github.io.git
-   git push -u origin main
-   ```
-3. In the repo, go to **Settings → Pages** and set **Source: Deploy from a branch → `main` /
-   `root`**. The `.nojekyll` file ensures the files are served as-is.
-4. The site goes live at <https://ywanglab.github.io/> within about a minute.
+The repository is **`ywanggeneticslab/ywanggeneticslab.github.io`**; enable Pages under
+**Settings → Pages → Source: Deploy from a branch → `main` / `root`**. The `.nojekyll` file
+ensures the files are served as-is. The site is live at <https://ywanggeneticslab.github.io/>.
 
 ## Updating later
 
