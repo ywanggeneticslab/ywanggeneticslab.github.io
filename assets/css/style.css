@@ -113,7 +113,9 @@ h1, h2, h3 { color: var(--ink); line-height: 1.25; }
 
 /* ---------------------------- CARDS ---------------------------- */
 .cards { display: grid; gap: 20px; }
-.research-cards { grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); }
+/* The four research themes are laid out as a fixed 2x2. An auto-fit grid would fit three
+   across at desktop widths and leave a single orphan card alone on the second row. */
+.research-cards { grid-template-columns: repeat(2, 1fr); }
 .resource-cards { grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); }
 .card {
   background: #fff; border: 1px solid var(--line); border-radius: var(--radius);
@@ -202,4 +204,9 @@ h1, h2, h3 { color: var(--ink); line-height: 1.25; }
   .news-date { flex-basis: auto; }
   .hero-inner { padding: 60px 24px 52px; }
   .section { padding: 56px 0; }
+}
+
+@media (max-width: 620px) {
+  /* Below this the 2x2 research grid gets too narrow to read; stack it. */
+  .research-cards { grid-template-columns: 1fr; }
 }
