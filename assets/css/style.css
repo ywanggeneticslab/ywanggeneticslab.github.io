@@ -53,6 +53,9 @@ h1, h2, h3 { color: var(--ink); line-height: 1.25; }
 .site-header {
   position: sticky; top: 0; z-index: 50;
   background: rgba(255, 255, 255, .92);
+  /* -webkit- prefix kept: unprefixed backdrop-filter only landed in Safari 18, so without
+     it the frosted nav silently degrades to flat white on earlier Safari / iOS Safari. */
+  -webkit-backdrop-filter: saturate(180%) blur(8px);
   backdrop-filter: saturate(180%) blur(8px);
   border-bottom: 1px solid var(--line);
 }

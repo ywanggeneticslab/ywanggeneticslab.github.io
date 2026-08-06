@@ -7,6 +7,21 @@
   <meta name="description" content="The Wang Lab at The Ohio State University develops computational and statistical methods that leverage large-scale biobank data to study disease trajectories and improve risk and progression prediction for equitable precision health." />
   <meta name="keywords" content="statistical genetics, polygenic risk scores, biobanks, disease trajectories, multi-ancestry prediction, precision health, GWAS, Ohio State University" />
   <meta name="author" content="Ying Wang" />
+  <link rel="canonical" href="https://ywanggeneticslab.github.io/" />
+
+  <!-- Social sharing (Open Graph / Twitter). Image URLs must be absolute. -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Wang Lab · The Ohio State University" />
+  <meta property="og:url" content="https://ywanggeneticslab.github.io/" />
+  <meta property="og:title" content="Wang Lab · The Ohio State University" />
+  <meta property="og:description" content="The Wang Lab at The Ohio State University develops computational and statistical methods that leverage large-scale biobank data to study disease trajectories and improve risk and progression prediction for equitable precision health." />
+  <meta property="og:image" content="https://ywanggeneticslab.github.io/assets/img/ying-wang.jpg" />
+  <meta property="og:image:alt" content="Ying Wang, Principal Investigator of the Wang Lab" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Wang Lab · The Ohio State University" />
+  <meta name="twitter:description" content="The Wang Lab at The Ohio State University develops computational and statistical methods that leverage large-scale biobank data to study disease trajectories and improve risk and progression prediction for equitable precision health." />
+  <meta name="twitter:image" content="https://ywanggeneticslab.github.io/assets/img/ying-wang.jpg" />
+
   <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg" />
   <link rel="stylesheet" href="assets/css/style.css" />
 </head>
@@ -16,7 +31,7 @@
     <nav class="nav container" aria-label="Primary">
       <a class="brand" href="#home">
         <span class="brand-mark">🧬</span>
-        <span class="brand-text">Wang<span class="brand-accent"> Lab</span></span>
+        <span>Wang<span class="brand-accent"> Lab</span></span>
       </a>
       <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav-menu">
         <span></span><span></span><span></span>
@@ -26,7 +41,8 @@
         <li><a href="#research">Research</a></li>
         <li><a href="#people">People</a></li>
         <li><a href="#publications">Publications</a></li>
-        <li><a href="#resources">Resources</a></li>
+        <!-- Resources nav item is hidden along with the Resources section below.
+             Restore both together when there is a real tool link to point at. -->
         <li><a href="#news">News</a></li>
         <li><a href="#join">Join Us</a></li>
         <li><a href="#contact">Contact</a></li>
@@ -66,7 +82,7 @@
         <p class="section-intro">
           Our work sits at the intersection of statistical genetics, biobank-scale data science,
           and precision health. We build integrative frameworks that combine genomics,
-          socio-environmental determinants, longitudinal electronic health records and other omics 
+          socio-environmental determinants, longitudinal electronic health records and other omics
           data to dissect the architecture of complex disease and to make risk prediction equitable
           across diverse populations.
         </p>
@@ -111,7 +127,7 @@
       <div class="container">
         <h2 class="section-title">People</h2>
 
-        <div class="person pi">
+        <div class="person">
           <img class="person-photo" src="assets/img/ying-wang.jpg"
                alt="Ying Wang, Principal Investigator of the Wang Lab" />
           <div class="person-body">
@@ -119,7 +135,7 @@
             <p class="person-role">Principal Investigator · Assistant Professor</p>
             <p class="person-affil">
               Department of Biomedical Informatics, College of Medicine<br />
-              Member, The Ohio State University Comprehensive Cancer Center (OSUCCC&nbsp;–&nbsp;James)<!-- TODO (site owner): confirm exact OSUCCC membership title -->
+              Member, The Ohio State University Comprehensive Cancer Center (OSUCCC&nbsp;–&nbsp;James)
             </p>
             <p class="person-bio">
               Ying is a statistical geneticist who develops and applies integrative modeling frameworks to combine biobank-scale genomic data, socio-environmental determinants, and longitudinal health records to better understand complex disease trajectories. Her research advances multi-ancestry genetic inference and cross-biobank harmonization, with the goal of building equitable and globally generalizable models for population-scale precision health. She is a recipient of the NIH–NHGRI K99/R00 Pathway to Independence Award. Before joining Ohio State, she was an Instructor in the Analytical and Translational Genetics Unit at Massachusetts General Hospital and the Broad Institute of MIT and Harvard, where she also completed her postdoctoral training. She earned her PhD in statistical genetics from the University of Queensland.
@@ -161,9 +177,9 @@
             K. Tsuo, Z. Shi, T. Ge, R. Mandla, K. Hou, Y. Ding, B. Pasaniuc, <strong>Y. Wang</strong>, A. R. Martin.
             All of Us diversity and scale improve polygenic prediction contextually with greatest
             improvements for underrepresented populations.
-            <em>Nature Genetics</em>, 2025.
+            <em>bioRxiv</em>, 2024. In press at <em>Nature Genetics</em>.
             <span class="pub-note">Y. Wang: co-senior/co-corresponding author.</span>
-            <a class="pub-doi" href="https://doi.org/10.1101/2024.08.06.606846" target="_blank" rel="noopener">DOI</a>
+            <a class="pub-doi" href="https://doi.org/10.1101/2024.08.06.606846" target="_blank" rel="noopener">bioRxiv</a>
           </li>
           <li>
             <strong>Y. Wang</strong>, Y. He, Y. Shi, D. C. Qian, K. J. Gray, R. Winn, A. R. Martin.
@@ -193,7 +209,7 @@
             <strong>Y. Wang</strong>, K. Tsuo, M. Kanai, B. M. Neale, A. R. Martin.
             Challenges and opportunities for developing more generalizable polygenic risk scores.
             <em>Annual Review of Biomedical Data Science</em>, 5:293–320, 2022.
-            <!-- TODO (site owner): add the DOI link for this paper if you'd like one. -->
+            <a class="pub-doi" href="https://doi.org/10.1146/annurev-biodatasci-111721-074830" target="_blank" rel="noopener">DOI</a>
           </li>
           <li>
             <strong>Y. Wang</strong>, J. Guo, G. Ni, J. Yang, P. M. Visscher, L. Yengo.
@@ -203,11 +219,14 @@
             <a class="pub-doi" href="https://doi.org/10.1038/s41467-020-17719-y" target="_blank" rel="noopener">DOI</a>
           </li>
         </ol>
-        <!-- TODO (site owner): add/prune entries as desired — full list is on Google Scholar. -->
       </div>
     </section>
 
-    <!-- ============================ RESOURCES / SOFTWARE ============================ -->
+    <!-- ============================ RESOURCES / SOFTWARE ============================
+         Hidden until GATE-GENE has a real repository or paper to link to. To restore:
+         uncomment this block, add the real URL to the resource link below, and
+         uncomment the matching "Resources" item in the nav menu above.
+
     <section id="resources" class="section section-alt">
       <div class="container">
         <h2 class="section-title">Resources &amp; Software</h2>
@@ -221,14 +240,14 @@
             <h3>GATE-GENE</h3>
             <p>Rare-variant survival testing for time-to-event phenotypes in large-scale biobanks.</p>
             <p class="resource-links">
-              <!-- TODO (site owner): replace with the real repository / paper links when available -->
-              <a class="tag" href="#resources" data-todo="repo-link">Code — coming soon</a>
+              <a class="tag" href="REPLACE_WITH_REAL_URL">Code</a>
             </p>
           </article>
-          <!-- TODO (site owner): add more tools here, or remove this whole section if not needed yet. -->
         </div>
       </div>
     </section>
+
+    ============================================================================ -->
 
     <!-- ============================ NEWS ============================ -->
     <section id="news" class="section">
@@ -304,25 +323,23 @@
 
     <!-- ============================ CONTACT ============================ -->
     <section id="contact" class="section">
-      <div class="container contact-inner">
-        <div>
-          <h2 class="section-title">Contact</h2>
-          <address class="contact-address">
-            <strong>Wang Lab</strong><br />
-            Department of Biomedical Informatics<br />
-            College of Medicine, The Ohio State University<br />
-            Lincoln Tower 250, 1800 Cannon Dr<br />
-            Columbus, OH 43210, USA
-          </address>
-          <p class="contact-email"><span class="email">wang.21236&nbsp;[AT]&nbsp;osu.edu</span></p>
-          <p class="contact-links">
-            <a href="https://scholar.google.com/citations?user=-aUwTJ8AAAAJ" target="_blank" rel="noopener">Google&nbsp;Scholar</a>
-            <span class="dot">·</span>
-            <a href="https://orcid.org/0000-0001-7808-6279" target="_blank" rel="noopener">ORCID</a>
-            <span class="dot">·</span>
-            <a href="assets/pdf/CV_YWANG.pdf" target="_blank" rel="noopener">CV</a>
-          </p>
-        </div>
+      <div class="container">
+        <h2 class="section-title">Contact</h2>
+        <address class="contact-address">
+          <strong>Wang Lab</strong><br />
+          Department of Biomedical Informatics<br />
+          College of Medicine, The Ohio State University<br />
+          Lincoln Tower 250, 1800 Cannon Dr<br />
+          Columbus, OH 43210, USA
+        </address>
+        <p class="contact-email"><span class="email">wang.21236&nbsp;[AT]&nbsp;osu.edu</span></p>
+        <p class="contact-links">
+          <a href="https://scholar.google.com/citations?user=-aUwTJ8AAAAJ" target="_blank" rel="noopener">Google&nbsp;Scholar</a>
+          <span class="dot">·</span>
+          <a href="https://orcid.org/0000-0001-7808-6279" target="_blank" rel="noopener">ORCID</a>
+          <span class="dot">·</span>
+          <a href="assets/pdf/CV_YWANG.pdf" target="_blank" rel="noopener">CV</a>
+        </p>
       </div>
     </section>
   </main>
@@ -331,7 +348,10 @@
   <footer class="site-footer">
     <div class="container footer-inner">
       <p>© 2026 Wang Lab · The Ohio State University</p>
-      <p><a href="#top">Back to top ↑</a></p>
+      <!-- Targets #home, not the #top header: the header is position:sticky, so while it is
+           stuck its own position IS the viewport top and the browser scrolls only as far as
+           scroll-padding-top (72px) instead of returning to the top. -->
+      <p><a href="#home">Back to top ↑</a></p>
     </div>
   </footer>
 

@@ -15,22 +15,30 @@ Everything lives in one page. To update content, edit the relevant section in
 | Research areas | `<section id="research">` |
 | People (PI + openings) | `<section id="people">` |
 | Publications | `<section id="publications">` |
-| Resources / Software | `<section id="resources">` |
 | News | `<section id="news">` |
 | Join Us | `<section id="join">` |
 | Contact | `<section id="contact">` |
 
 Styles are in [`assets/css/style.css`](assets/css/style.css); nav behavior in
 [`assets/js/main.js`](assets/js/main.js). The PI photo is `assets/img/ying-wang.jpg` and the CV
-is `assets/pdf/CV_YWANG.pdf`. Search `index.html` for `TODO` to find the few items to fill in
-(e.g., real software/repo links).
+is `assets/pdf/CV_YWANG.pdf`.
+
+A **Resources & Software** section exists but is commented out in `index.html` (search for
+`RESOURCES / SOFTWARE`) — it was hidden because its only entry, GATE-GENE, had no public
+repository or paper to link to yet. To bring it back, uncomment the section, replace
+`REPLACE_WITH_REAL_URL` with the real link, and uncomment the matching `Resources` item in the
+nav menu.
+
+Social sharing (Open Graph / Twitter card) metadata lives in `<head>`. If you edit the page
+`description`, update the `og:description` / `twitter:description` copies too — they are
+intentionally identical.
 
 ## Preview locally
 
 No Ruby/Node/Docker needed. From this folder:
 
 ```bash
-python -m http.server 8000
+python3 -m http.server 8000
 ```
 
 Then open <http://localhost:8000>. (Or just open `index.html` in a browser.)
