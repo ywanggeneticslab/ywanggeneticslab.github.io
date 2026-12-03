@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Genetic architecture of disease trajectories · Wang Lab</title>
+  <meta name="description" content="How common and rare genetic variants influence disease susceptibility, onset, progression and complications." />
+  <meta name="author" content="Ying Wang" />
+  <meta name="theme-color" content="#0b2545" />
+  <link rel="canonical" href="https://ywanggeneticslab.github.io/research-trajectories.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Wang Lab" />
+  <meta property="og:url" content="https://ywanggeneticslab.github.io/research-trajectories.html" />
+  <meta property="og:title" content="Genetic architecture of disease trajectories · Wang Lab" />
+  <meta property="og:description" content="How common and rare genetic variants influence disease susceptibility, onset, progression and complications." />
+  <meta property="og:image" content="https://ywanggeneticslab.github.io/assets/img/ying-wang.jpg" />
+  <meta name="twitter:card" content="summary" />
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Header and footer are repeated on every page; keep them in sync when editing. -->
+  <header class="site-header">
+    <nav class="nav container" aria-label="Primary">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true">W</span>
+        <span>Wang Lab</span>
+      </a>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="nav-menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="research.html" aria-current="page">Research</a></li>
+        <li><a href="people.html">People</a></li>
+        <li><a href="publications.html">Publications</a></li>
+        <li><a href="resources.html">Resources</a></li>
+        <li><a href="news.html">News</a></li>
+        <li><a href="join.html">Join Us</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <header class="page-head">
+      <div class="container">
+        <p class="page-kicker"><a href="research.html">Research</a> · Theme 01</p>
+        <h1>Genetic architecture of disease trajectories</h1>
+        <p class="page-lede">How common and rare genetic variants influence disease susceptibility, onset, progression and complications.</p>
+      </div>
+    </header>
+    <div class="container page-body">
+        <section class="block" aria-labelledby="q-h">
+          <h2 id="q-h">Questions</h2>
+          <ul class="questions">
+            <li>Do the genetic factors that influence disease onset also influence its progression?</li>
+            <li>Which genes carry rare variants that affect when disease occurs?</li>
+            <li>How do censoring, sparse events and overlapping clinical diagnoses affect inference about genetic sharing across disease transitions?</li>
+          </ul>
+        </section>
+
+        <section class="block" aria-labelledby="proj-h">
+          <h2 id="proj-h">Current work</h2>
+          <article class="proj">
+            <h3>GATE-GENE <span class="tag tag-lab-led">Lab-led</span></h3>
+            <p>Time-to-event analysis preserves disease timing, but rare-variant testing of post-diagnosis progression is challenged by sparse carrier events and extensive censoring. GATE-GENE is a scalable gene-based framework, built on the GATE frailty model, that maintains calibration under these conditions.</p>
+            <p>Across 300 onset phenotypes in UK Biobank, GATE-GENE identified 107 exome-wide significant associations involving 89 genes. Across 95 multi-state trajectories, onset and progression showed limited detectable sharing of rare-variant signals, with key patterns reproduced in three ancestry groups in <em>All of Us</em>.</p>
+            <p class="proj-links"><a href="https://doi.org/10.64898/2026.11.14.26368035" target="_blank" rel="noopener">Preprint</a> · <a href="https://gategene.org" target="_blank" rel="noopener">Results browser (gategene.org)</a></p>
+          </article>
+          <article class="proj">
+            <h3>GBMI longitudinal genetics <span class="tag tag-collaborative">Collaborative</span></h3>
+            <p>We contribute to the Global Biobank Meta-analysis Initiative (GBMI) longitudinal genetics initiative, an international collaborative effort investigating the genetic architecture of disease onset and progression across global biobanks.</p>
+          </article>
+        </section>
+        <section class="block" aria-labelledby="pubs-h">
+          <h2 id="pubs-h">Related publications</h2>
+          <ul class="refs">
+            <li><a href="publications.html#pub-gategene">Wang <em>et al.</em> Exome-wide rare-variant associations vary across disease trajectories. <cite>medRxiv</cite> 2026 (preprint)</a></li>
+          </ul>
+        </section>
+        <p class="note">Polygenic prediction of onset and progression from GBMI survival GWAS is described under <a href="research-ai.html">theme 04</a>.</p>
+
+        <p class="cta-line">Interested in this area? See <a href="join.html">Join Us</a>.</p>
+
+        <nav class="theme-nav" aria-label="Research themes">
+          <a href="research-ai.html">← 04 · AI and data science for precision health</a>
+          <a href="research-diversity.html">02 · Population diversity and genomic generalizability →</a>
+        </nav>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p><strong>Wang Lab</strong> · Statistical Genetics &amp; Computational Genomics</p>
+      <p class="support">Our research is supported by the National Human Genome Research Institute
+        (NHGRI) of the National Institutes of Health.</p>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>

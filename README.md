@@ -7,50 +7,48 @@ static site — plain HTML/CSS/JS, no build step — served directly by GitHub P
 
 ## Editing
 
-Everything lives in one page. To update content, edit the relevant section in
-[`index.html`](index.html):
+A small multi-page static site (plain HTML/CSS/JS, no build step).
 
-| Section | Where |
+| Page | File |
 | --- | --- |
-| Headline, mission, hero figure | `<section id="home">` |
-| Susceptibility vs progression figure, two challenges, flagship projects, vision, collaborations | `<section id="research">` |
-| PI profile, honors, profile links | `<section id="people">` |
-| Preprints + published articles (verified against Crossref) | `<section id="publications">` |
-| Methods & Resources | `<section id="methods">` |
-| News | `<section id="news">` |
-| Join Us | `<section id="join">` |
-| Contact | `<section id="contact">` |
+| Home: mission, four research themes, selected research, latest news, join invitation | `index.html` |
+| Research landing (~250 words), disease-course figure, theme links | `research.html` |
+| Theme 01 · Disease trajectories (GATE-GENE, GBMI longitudinal) | `research-trajectories.html` |
+| Theme 02 · Population diversity (multi-ancestry PRS, GBMI PRS, All of Us) | `research-diversity.html` |
+| Theme 03 · Integrative genomics and multi-omics | `research-integrative.html` |
+| Theme 04 · AI and data science (longitudinal PRS) | `research-ai.html` |
+| PI, lab members, collaborators & friends | `people.html` |
+| Preprints and peer-reviewed papers | `publications.html` |
+| GATE-GENE, longitudinal PRS, GBMI PRS | `resources.html` |
+| News | `news.html` |
+| Join Us (Toronto pathway) | `join.html` |
+| Contact | `contact.html` |
 
-Styles are in [`assets/css/style.css`](assets/css/style.css) (navy/teal palette and serif/sans
-font stacks defined as CSS variables at the top); nav behavior in
-[`assets/js/main.js`](assets/js/main.js). The page shows `assets/img/ying-wang-480.jpg`; the
-full-size `ying-wang.jpg` is used only for social-sharing previews.
+**The header and footer are repeated in every page.** When changing the nav, footer or funding
+line, update all twelve files (a find-and-replace across `*.html` works). Mark the current page
+in the nav with `aria-current="page"`; theme pages mark "Research".
 
-Keep the primary nav to seven items or fewer. Projects and Collaborations live inside Research
-(`#projects`, `#collaborations` anchors).
+Styles are in [`assets/css/style.css`](assets/css/style.css) (palette and font stacks are CSS
+variables at the top); the mobile menu is in [`assets/js/main.js`](assets/js/main.js). Pages
+use `assets/img/ying-wang-480.jpg`; the full-size photo is only for social-sharing previews.
 
-**Methods & Resources:** list only resources that are publicly accessible.
-
-**Selected research** (just below the hero) features 2–3 outputs, each labeled Published /
-Preprint / Ongoing.
-
-**Profile links:** a CV link is stubbed in a comment under the PI bio; add `assets/pdf/CV.pdf`
-and uncomment.
-
-**Projects:** keep descriptions high-level. Do not post unpublished or embargoed results.
-
-Social sharing (Open Graph / Twitter card) metadata lives in `<head>`. If you edit the page
-`description`, update the `og:description` / `twitter:description` copies too — they are
-intentionally identical.
+Content rules:
+- Label projects as **Lab-led**, **Collaborative**, **Established program** or **Emerging
+  direction**. GBMI longitudinal genetics is collaborative; do not present it as lab-led.
+- The longitudinal PRS project links to its GitHub repository; do not link the phenome-derived
+  PRS / social determinants preprint as if it were the longitudinal PRS manuscript.
+- Resources lists only publicly accessible links. Add GATE-GENE code once the repository is public.
+- Publications: reverse chronological; bold the PI; `*` marks corresponding authors (verified
+  from the journal or preprint page).
+- Keep the nav to seven items.
 
 ## Planned updates
 
 - **January 2027 (U of T appointment effective):** remove the "Moving to Toronto" announcement
-  strip, make UTSC / Cell & Systems Biology the primary affiliation in the hero PI line, People,
+  strip (in `index.html`), make UTSC / Cell & Systems Biology the primary affiliation in the hero PI line, People,
   Contact, footer and `<head>` metadata, and retire OSU contact details. Add SHN only when
   public. Add a Canada Research Chair title only after its formal announcement.
-- When GATE-GENE code is public: replace "Code: release planned with publication" with Code /
-  Docs links (project card and Methods & Resources).
+- When GATE-GENE code is public: add a Code link on `resources.html` and `research-trajectories.html`.
 - As the lab grows: individual project pages, trainee profiles, paper-associated code/data
   links (Paper · Code · Data), original figures or graphical abstracts.
 - Consider a short custom domain (still hosted on GitHub Pages).
