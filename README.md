@@ -29,9 +29,10 @@ full-size `ying-wang.jpg` is used only for social-sharing previews.
 Keep the primary nav to seven items or fewer. Projects and Collaborations live inside Research
 (`#projects`, `#collaborations` anchors).
 
-**Methods & Resources:** GATE-GENE is marked "In development". When software is public, replace
-the badge with Code / Docs / Cite links. Add the GATE-GENE preprint to the Preprints list (a
-placeholder comment marks the spot).
+**Methods & Resources:** list only resources that are publicly accessible.
+
+**Selected research** (just below the hero) features 2–3 outputs, each labeled Published /
+Preprint / Ongoing.
 
 **Profile links:** a CV link is stubbed in a comment under the PI bio; add `assets/pdf/CV.pdf`
 and uncomment.
@@ -44,14 +45,15 @@ intentionally identical.
 
 ## Planned updates
 
-- **When the University of Toronto appointment is effective:** update the hero PI line, PI
-  affiliation, Contact address/email, Join Us graduate pathways, footer, and `<head>` metadata;
-  add the SHN affiliation. Add any Canada Research Chair title only once it is formally announced.
-- As the lab grows: split into separate pages (Research / People / Publications / …), give each
-  flagship project its own page, add lab members/alumni, and add an "Independent lab
-  publications" group at the top of the publication list.
-- Consider a short custom domain (still hosted on GitHub Pages) for continuity across
-  institutions.
+- **January 2027 (U of T appointment effective):** remove the "Moving to Toronto" announcement
+  strip, make UTSC / Cell & Systems Biology the primary affiliation in the hero PI line, People,
+  Contact, footer and `<head>` metadata, and retire OSU contact details. Add SHN only when
+  public. Add a Canada Research Chair title only after its formal announcement.
+- When GATE-GENE code is public: replace "Code: release planned with publication" with Code /
+  Docs links (project card and Methods & Resources).
+- As the lab grows: individual project pages, trainee profiles, paper-associated code/data
+  links (Paper · Code · Data), original figures or graphical abstracts.
+- Consider a short custom domain (still hosted on GitHub Pages).
 
 ## Preview locally
 

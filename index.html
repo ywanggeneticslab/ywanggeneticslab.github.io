@@ -52,6 +52,17 @@
   </header>
 
   <main id="main" tabindex="-1">
+    <!-- Dated announcement. Appointment is public on the U of T CSB faculty profile
+         (https://csb.utoronto.ca/faculty/ying-wang/). Update or remove after January 2027.
+         Do NOT add the CRC title until it is formally announced. -->
+    <aside class="announce" aria-label="Lab announcement">
+      <div class="container">
+        <p><strong>Moving to Toronto:</strong> the Wang Lab joins the University of Toronto
+          Scarborough in January 2027. <a href="#join-toronto">Graduate students and postdocs:
+          see how to join us in Toronto</a>.</p>
+      </div>
+    </aside>
+
     <!-- ============================ HERO ============================ -->
     <section id="home" class="hero">
       <div class="container hero-inner">
@@ -59,9 +70,10 @@
           <p class="eyebrow">Wang Lab · Statistical Genetics &amp; Computational Genomics</p>
           <h1>Understanding disease across populations and over&nbsp;time.</h1>
           <p class="lead">
-            We study how genetic and environmental factors shape who develops disease
-            (<em>susceptibility</em>) and how it unfolds over time (<em>progression</em>), and
-            whether those answers hold across diverse populations.
+            We develop statistical and computational methods to understand who develops disease,
+            when it begins, and how it progresses. Our research integrates genetics, environmental
+            factors and longitudinal health data to advance discovery and prediction across diverse
+            populations.
           </p>
           <p class="pi-line">
             Led by <a href="#people">Ying Wang, MD, PhD</a> · Department of Biomedical Informatics,
@@ -89,43 +101,79 @@
       </div>
     </section>
 
+    <!-- ============================ SELECTED RESEARCH ============================
+         Two or three representative outputs. Label each as Published / Preprint / Ongoing.
+         Publisher figures are not reproduced here (copyright); add original or
+         openly licensed graphical abstracts if desired. -->
+    <section class="selected" aria-labelledby="selected-title">
+      <div class="container">
+        <h2 id="selected-title" class="selected-title">Selected research</h2>
+        <div class="selected-grid">
+          <article>
+            <p class="sel-meta"><span class="badge">Preprint</span> medRxiv · 2026</p>
+            <h3><a href="#pub-gategene">Rare-variant associations vary across disease trajectories</a></h3>
+            <p>GATE-GENE, a scalable gene-based time-to-event method, reveals limited detectable
+              sharing of rare-variant signals between disease onset and progression.</p>
+          </article>
+          <article>
+            <p class="sel-meta"><span class="badge badge-pub">Published</span> Nature Genetics · 2026</p>
+            <h3><a href="#pub-aou">Population diversity improves polygenic prediction</a></h3>
+            <p>In the <em>All of Us</em> Research Program, diversity and scale yield
+              context-dependent gains, largest for underrepresented populations.</p>
+          </article>
+          <article>
+            <p class="sel-meta"><span class="badge">Preprint</span> medRxiv · 2026</p>
+            <h3><a href="#pub-sdoh">Genetic risk depends on social context</a></h3>
+            <p>Phenome-derived polygenic scores and social determinants of health jointly shape
+              disease risk.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
     <!-- ============================ RESEARCH ============================ -->
     <section id="research" class="section">
       <div class="container">
         <h2 class="section-title">Research</h2>
         <div class="prose">
           <p class="section-lede">
-            Human genetics has found many variants that influence <em>whether</em> disease occurs,
-            but far less about <em>when</em> it begins and <em>how</em> it unfolds, and mostly in a
-            narrow slice of the world's populations. We develop statistical methods as the means to
-            answer these biological questions at biobank scale.
+            Genetic studies have mapped thousands of loci for disease risk. A growing body of work
+            now asks how genetics shapes disease timing and progression, but these questions remain
+            far less understood than susceptibility, and most data still come from a narrow slice
+            of the world's populations. Our lab studies <em>susceptibility</em>, <em>onset</em> and
+            <em>progression</em> together, across populations and at biobank scale, developing the
+            statistical methods these questions require.
           </p>
         </div>
 
-        <!-- Figure: susceptibility vs. progression (HTML, so text stays legible on phones) -->
+        <!-- Figure: disease as a multi-state trajectory (HTML, so text stays legible on phones) -->
         <figure class="course" aria-labelledby="course-cap">
           <div class="course-brackets">
-            <div class="br br-sus"><strong>Susceptibility</strong><span>Who develops disease?</span></div>
-            <div class="br br-prog"><strong>Progression</strong><span>When does it begin, and how does it unfold?</span></div>
+            <div class="br br-sus"><strong>Susceptibility &amp; onset</strong><span>Who develops disease, and when?</span></div>
+            <div class="br br-prog"><strong>Progression</strong><span>How does it unfold after diagnosis?</span></div>
           </div>
-          <div class="course-bar" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+          <div class="course-bar" aria-hidden="true"><i></i><i></i><i></i></div>
           <ol class="course-stages">
-            <li>Healthy</li><li>Onset</li><li>Progression</li><li>Complications</li>
+            <li>Healthy (T0)</li><li>First diagnosis (T1)</li><li>Downstream disease (T2)</li>
           </ol>
-          <figcaption id="course-cap">Influences on susceptibility and on progression need not be the
-            same. Case-control studies capture the first; we model the full course.</figcaption>
+          <figcaption id="course-cap">Case-control analyses collapse this history into binary status.
+            Modeling each transition separately shows that genetic associations can differ: in our
+            <a href="#pub-gategene">GATE-GENE analyses</a>, rare-variant signals for onset
+            (T0→T1) and progression (T1→T2) showed limited detectable sharing.</figcaption>
         </figure>
 
         <div class="challenges">
           <div>
             <h3>Population generalizability</h3>
-            <p>Findings and risk models built in one population often transfer poorly to others. We
-              ask which genetic effects are shared and what limits transferability.</p>
+            <p>Genetic findings and risk models often transfer poorly across populations. This
+              reflects differences in allele frequency, linkage disequilibrium, genetic architecture,
+              training sample size and methodology, not only differences in genetic effects.</p>
           </div>
           <div>
             <h3>The static representation of disease</h3>
-            <p>Most genetic studies reduce disease to a yes-or-no outcome at one time point. We model
-              it as a trajectory of onset, progression and complications.</p>
+            <p>Conventional case-control studies summarize disease history as binary status, leaving
+              the timing of onset, progression and transitions between disease states largely
+              unmodeled. We model disease as a trajectory.</p>
           </div>
         </div>
 
@@ -138,31 +186,39 @@
             differ from those that determine susceptibility, and are they shared across
             populations?</p>
           <dl class="gia">
-            <div><dt>Gap</dt><dd>Genome-wide studies mostly compare cases with controls; the genetics
-              of onset and progression remain poorly characterized, especially beyond
-              European-ancestry cohorts.</dd></div>
+            <div><dt>Gap</dt><dd>Binary case-control GWAS collapse disease timing into a single
+              status, so genetic effects on onset and progression remain poorly characterized,
+              especially beyond European-ancestry cohorts.</dd></div>
             <div><dt>Approach</dt><dd>Time-to-event phenotypes harmonized across Global Biobank
               Meta-analysis Initiative (GBMI) biobanks, analyzed with survival-based association
               methods.</dd></div>
             <div><dt>Impact</dt><dd>Separating variants that affect <em>whether</em> disease occurs
               from those that affect <em>when</em> and <em>how</em>.</dd></div>
           </dl>
-          <p class="related">Builds on: <a href="#pub-gbmi">GBMI polygenic risk analyses, <cite>Cell Genomics</cite> 2023</a> · Ongoing</p>
+          <p class="related"><span class="badge">Ongoing</span> Builds on:
+            <a href="#pub-gbmi">GBMI polygenic risk analyses, <cite>Cell Genomics</cite> 2023</a> ·
+            <a href="#pub-gategene">GATE-GENE (<cite>medRxiv</cite> 2026)</a></p>
         </article>
 
         <article class="project">
           <h4>GATE-GENE</h4>
-          <p class="project-q">Which genes carry rare variants that shape when disease occurs?</p>
+          <p class="project-q">Do the rare variants that influence disease onset also influence
+            its progression?</p>
           <dl class="gia">
-            <div><dt>Gap</dt><dd>Gene-based rare-variant tests were built for binary and quantitative
-              traits; under the heavy censoring typical of biobanks they can inflate type I
-              error.</dd></div>
-            <div><dt>Approach</dt><dd>Extends the GATE frailty model to gene-based burden, SKAT and
-              SKAT-O tests that account for relatedness and population structure.</dd></div>
-            <div><dt>Impact</dt><dd>Rare-variant discovery for disease onset and progression from
-              biobank sequencing data.</dd></div>
+            <div><dt>Gap</dt><dd>Time-to-event analysis preserves disease timing, but rare-variant
+              testing of post-diagnosis progression is challenged by sparse carrier events and
+              extensive censoring, which strain calibration at biobank scale.</dd></div>
+            <div><dt>Approach</dt><dd>GATE-GENE, a scalable gene-based extension of the GATE
+              frailty-model framework that maintains calibration under these conditions, applied
+              to onset and to multi-state disease trajectories.</dd></div>
+            <div><dt>Findings</dt><dd>107 exome-wide significant associations across 300 onset
+              phenotypes in UK Biobank. Across 95 trajectories, onset and progression showed limited
+              detectable sharing of rare-variant signals, with key patterns reproduced in three
+              ancestry groups in <em>All of Us</em>.</dd></div>
           </dl>
-          <p class="related">Presented at ASHG 2025 · <a href="#methods">Methods &amp; Resources</a></p>
+          <p class="related"><span class="badge">Preprint</span>
+            <a href="#pub-gategene">Wang <em>et al.</em>, <cite>medRxiv</cite> 2026</a> ·
+            Software: release planned with publication</p>
         </article>
 
         <article class="project">
@@ -170,14 +226,16 @@
           <p class="project-q">How does genetic risk combine with social and environmental context to
             shape disease over time?</p>
           <dl class="gia">
-            <div><dt>Gap</dt><dd>Polygenic scores are usually treated as static, context-free
-              predictors, yet genetic risk is realized within social context and over time.</dd></div>
+            <div><dt>Gap</dt><dd>Polygenic scores are often evaluated as context-free predictors,
+              yet genetic risk is realized within social and environmental context and over
+              time.</dd></div>
             <div><dt>Approach</dt><dd>Jointly models phenome-derived polygenic scores, social
               determinants of health and longitudinal health records (NIH-NHGRI K99/R00).</dd></div>
             <div><dt>Impact</dt><dd>Identifying when, and for whom, genetic risk is most
               informative.</dd></div>
           </dl>
-          <p class="related">Related: <a href="#pub-sdoh">Wang <em>et al.</em>, <cite>medRxiv</cite> 2026 (preprint)</a></p>
+          <p class="related"><span class="badge">Preprint</span>
+            <a href="#pub-sdoh">Wang <em>et al.</em>, <cite>medRxiv</cite> 2026</a></p>
         </article>
 
         <article class="project">
@@ -188,22 +246,24 @@
             <div><dt>Gap</dt><dd>Polygenic prediction is substantially less accurate in populations
               underrepresented in genetic studies.</dd></div>
             <div><dt>Approach</dt><dd>Theory and empirical analyses across GBMI, <em>All of Us</em>
-              and UK Biobank, quantifying the roles of ancestry, genetic architecture and
-              methodology.</dd></div>
+              and UK Biobank quantifying how allele frequency, linkage disequilibrium, genetic
+              architecture, training sample size and methodology shape accuracy.</dd></div>
             <div><dt>Impact</dt><dd>Showed that cohort diversity and scale improve prediction, with
               the greatest gains for underrepresented populations.</dd></div>
           </dl>
-          <p class="related">Related: <a href="#pub-aou"><cite>Nature Genetics</cite> 2026</a> ·
+          <p class="related"><span class="badge badge-pub">Published</span>
+            <a href="#pub-aou"><cite>Nature Genetics</cite> 2026</a> ·
             <a href="#pub-cg23"><cite>Cell Genomics</cite> 2023</a> ·
-            <a href="#pub-nc20"><cite>Nature Communications</cite> 2020</a></p>
+            <a href="#pub-nc20"><cite>Nature Communications</cite> 2020</a> ·
+            <a href="#pub-arbds">review, <cite>Annu Rev Biomed Data Sci</cite> 2022</a></p>
         </article>
 
         <!-- ---------------- Vision ---------------- -->
         <div class="vision">
           <h3>Vision</h3>
           <p>We aim to build a genetics of disease that is both <strong>dynamic</strong> and
-            <strong>generalizable</strong>: one that explains not only who is at risk but how disease
-            unfolds over time, and whose conclusions hold in the populations and health systems where
+            <strong>generalizable</strong>: one that explains who is at risk, when disease begins and
+            how it unfolds, and whose conclusions hold in the populations and health systems where
             they are applied.</p>
         </div>
 
@@ -226,8 +286,9 @@
               <li>Global Biobank Meta-analysis Initiative (GBMI) and the <em>All of Us</em> Research
                 Program.</li>
             </ul>
-            <p class="note">Both labs are co-authors on our
-              <a href="#pub-cg23">2023 <cite>Cell Genomics</cite> study</a>.</p>
+            <p class="note">Shared work includes the <a href="#pub-gategene">GATE-GENE preprint</a>
+              (Zhou Lab) and our <a href="#pub-cg23">2023 <cite>Cell Genomics</cite> study</a>
+              (both labs).</p>
           </div>
           <div>
             <h4>Open to new partnerships</h4>
@@ -254,6 +315,10 @@
               Assistant Professor, Department of Biomedical Informatics, College of Medicine,
               The Ohio State University<br />
               Member, OSU Comprehensive Cancer Center (<span class="nowrap">OSUCCC – James</span>)</p>
+            <p class="person-next"><strong>From January 2027:</strong> Assistant Professor,
+              Department of Biological Sciences, University of Toronto Scarborough; graduate
+              appointment in
+              <a href="https://csb.utoronto.ca/faculty/ying-wang/" target="_blank" rel="noopener">Cell &amp; Systems Biology</a>.</p>
             <p>
               Ying is a statistical geneticist studying how genetic and environmental factors shape
               disease susceptibility and progression across diverse populations. Before joining Ohio
@@ -266,6 +331,7 @@
               <li>NIH-NHGRI K99/R00 Pathway to Independence Award (2025)</li>
               <li>First author, GBMI polygenic risk analyses across global biobanks (<cite>Cell Genomics</cite> 2023)</li>
               <li>Co-senior and co-corresponding author, <em>All of Us</em> polygenic prediction study (<cite>Nature Genetics</cite> 2026)</li>
+              <li>First and co-corresponding author, GATE-GENE rare-variant trajectory study (<cite>medRxiv</cite> 2026)</li>
               <li>ASHG Trainee Research Excellence Award, Postdoctoral Semifinalist (2025)</li>
             </ul>
             <p class="person-links">
@@ -278,7 +344,7 @@
           </div>
         </div>
 
-        <p class="team-note">The lab launched in July 2026 and is recruiting its first members. See
+        <p class="team-note">The lab is recruiting its first members in Toronto. See
           <a href="#join">Join Us</a>.</p>
       </div>
     </section>
@@ -297,7 +363,16 @@
         <!-- As the lab grows, add an "Independent lab" group first. -->
         <h3 class="pub-group">Preprints</h3>
         <ol class="pub-list">
-          <!-- GATE-GENE preprint: add here once the DOI is available. -->
+          <li id="pub-gategene">
+            <span class="pub-title">Exome-wide rare-variant associations vary across disease
+              trajectories.</span>
+            <span class="pub-authors"><strong>Y. Wang</strong>, W. Luo, L. Hu, T. Chen, W. Lu, C. Dowd,
+              C. Wen, W. Bi, S. Koyama, I. Surakka, B. M. Neale, M. Daly, P. Natarajan, A. R. Martin,
+              W. Zhou.</span>
+            <span class="pub-venue"><cite>medRxiv</cite>, 2026. <span class="badge">Preprint, not peer reviewed</span>
+              <a href="https://doi.org/10.64898/2026.11.14.26368035" target="_blank" rel="noopener">doi:10.64898/2026.11.14.26368035</a></span>
+            <span class="pub-role">Y. Wang: first and co-corresponding author. Introduces GATE-GENE.</span>
+          </li>
           <li id="pub-sdoh">
             <span class="pub-title">Phenome-derived polygenic scores and social determinants jointly
               shape context-dependent disease risk.</span>
@@ -380,20 +455,22 @@
 
         <div class="methods">
           <article class="method">
-            <h3>GATE-GENE <span class="badge">In development</span></h3>
-            <p>Gene-based rare-variant association tests (burden, SKAT, SKAT-O) for time-to-event
-              phenotypes in large biobanks, built on the GATE frailty-model framework. Presented at
-              ASHG 2025; software will be released with the preprint.</p>
+            <h3>GATE-GENE</h3>
+            <p>Scalable gene-based rare-variant association testing for censored time-to-event
+              phenotypes, calibrated for sparse carrier events, applied to disease onset and
+              multi-state trajectories.</p>
+            <p class="method-links"><a href="https://doi.org/10.64898/2026.11.14.26368035" target="_blank" rel="noopener">Preprint</a>
+              <span class="badge">Code: release planned with publication</span></p>
           </article>
           <article class="method">
             <h3>Polygenic risk in context</h3>
             <p>A framework combining phenome-derived polygenic scores with social determinants of
-              health to evaluate context-dependent disease risk
-              (<a href="#pub-sdoh"><cite>medRxiv</cite> 2026</a>).</p>
+              health to evaluate context-dependent disease risk.</p>
+            <p class="method-links"><a href="https://doi.org/10.64898/2026.04.16.26351039" target="_blank" rel="noopener">Preprint</a></p>
           </article>
         </div>
-        <p class="note">Code from our published work is shared on
-          <a href="https://github.com/ywangleo" target="_blank" rel="noopener">GitHub</a>.</p>
+        <p class="note">Only publicly available resources are listed. Code from earlier
+          multi-ancestry PRS work is on <a href="https://github.com/ywangleo" target="_blank" rel="noopener">GitHub</a>.</p>
       </div>
     </section>
 
@@ -402,6 +479,18 @@
       <div class="container">
         <h2 class="section-title">News</h2>
         <ul class="news-list">
+          <li>
+            <time datetime="2026-12">Dec 2026</time>
+            <p>Ying will join the Department of Biological Sciences at the University of Toronto
+              Scarborough as an Assistant Professor in January 2027, and the lab will move to
+              Toronto. See <a href="#join-toronto">joining us in Toronto</a>.</p>
+          </li>
+          <li>
+            <time datetime="2026-11">Nov 2026</time>
+            <p>New preprint introducing GATE-GENE: exome-wide rare-variant associations vary across
+              disease trajectories.
+              <a href="https://doi.org/10.64898/2026.11.14.26368035" target="_blank" rel="noopener">medRxiv</a></p>
+          </li>
           <li>
             <time datetime="2026-09">Sep 2026</time>
             <p>Our <em>All of Us</em> polygenic prediction study is published in
@@ -461,19 +550,20 @@
               <li>Polygenic risk in social and environmental context</li>
               <li>Transferability of genetic prediction across populations</li>
             </ul>
-            <h3>Positions</h3>
+            <h3 id="join-toronto">Joining us in Toronto (from January 2027)</h3>
             <ul>
+              <li><strong>Graduate students:</strong> apply through the
+                <a href="https://csb.utoronto.ca/graduate/prospective-students/" target="_blank" rel="noopener">Cell &amp; Systems Biology graduate program</a>
+                at the University of Toronto and name Ying Wang as a potential supervisor. Please
+                email before applying.</li>
               <li><strong>Postdoctoral researchers</strong> with a PhD in statistical genetics,
                 biostatistics, computational biology, computer science or a related field.</li>
-              <li><strong>PhD students</strong> applying through OSU graduate programs in biomedical
-                informatics, biostatistics or related quantitative fields; mention the lab in your
-                application.</li>
-              <li><strong>Rotation students</strong> at OSU: email to discuss a project.</li>
+              <li><strong>Undergraduates at UTSC</strong> interested in research projects.</li>
             </ul>
           </div>
         </div>
         <p class="join-cta">To apply, email a short note on your background and interests with your
-          CV to the address under <a href="#contact">Contact</a>.</p>
+          CV. Toronto inquiries: <span class="email">ying1.wang [at] utoronto.ca</span>.</p>
       </div>
     </section>
 
@@ -492,6 +582,8 @@
           <div>
             <!-- "[at]" instead of "@" so address scrapers cannot harvest this. -->
             <p class="contact-email"><span class="email">ying.wang [at] osumc.edu</span></p>
+            <p><strong>From January 2027:</strong> Department of Biological Sciences, University of
+              Toronto Scarborough · <span class="email">ying1.wang [at] utoronto.ca</span></p>
             <p>Prospective trainees: see <a href="#join">Join Us</a>.<br />
               Collaborators: see <a href="#collaborations">Collaborations</a>.</p>
           </div>
