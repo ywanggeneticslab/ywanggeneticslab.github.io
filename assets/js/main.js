@@ -79,8 +79,8 @@
           winner = s;
         }
       });
-      // Nothing has crossed the line yet (very top of the page): fall back to the first.
-      setActive("#" + (winner || sections[0]).id);
+      // Nothing has crossed the line yet (still in the hero): highlight nothing.
+      setActive(winner ? "#" + winner.id : null);
     }
 
     // The observer is only a cheap trigger: it fires exactly when a section boundary
