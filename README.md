@@ -36,9 +36,6 @@ placeholder comment marks the spot).
 **Profile links:** a CV link is stubbed in a comment under the PI bio; add `assets/pdf/CV.pdf`
 and uncomment.
 
-**Collaborators:** Dr. Wei Zhou's affiliation is omitted until it can be verified (see the
-comment in the Collaborations block).
-
 **Projects:** keep descriptions high-level. Do not post unpublished or embargoed results.
 
 Social sharing (Open Graph / Twitter card) metadata lives in `<head>`. If you edit the page
