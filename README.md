@@ -1,22 +1,20 @@
 # ywanggeneticslab.github.io
 
 Website for the **Wang Lab** (Statistical Genetics & Computational Genomics), currently at The
-Ohio State University, Department of Biomedical Informatics, College of Medicine. A single-page
-static site — plain HTML/CSS/JS, no build step — served directly by GitHub Pages at
+Ohio State University, Department of Biomedical Informatics, College of Medicine. A small
+multi-page static site — plain HTML/CSS/JS, no build step — served directly by GitHub Pages at
 <https://ywanggeneticslab.github.io/>.
 
 ## Editing
 
-A small multi-page static site (plain HTML/CSS/JS, no build step).
-
 | Page | File |
 | --- | --- |
 | Home: mission, four research themes, selected research, latest news, join invitation | `index.html` |
-| Research landing (~250 words), disease-course figure, theme links | `research.html` |
+| Research landing: two limitations, disease-course figure, Discover → Understand → Predict framework linking the four themes | `research.html` |
 | Theme 01 · Disease trajectories (GATE-GENE, GBMI longitudinal) | `research-trajectories.html` |
 | Theme 02 · Population diversity (multi-ancestry PRS, GBMI PRS, All of Us) | `research-diversity.html` |
 | Theme 03 · Integrative genomics and multi-omics | `research-integrative.html` |
-| Theme 04 · AI and data science (longitudinal PRS) | `research-ai.html` |
+| Theme 04 · Dynamic prediction and AI for health (longitudinal PRS) | `research-ai.html` |
 | PI, lab members, collaborators & friends | `people.html` |
 | Preprints and peer-reviewed papers | `publications.html` |
 | GATE-GENE, longitudinal PRS, GBMI PRS | `resources.html` |
@@ -33,14 +31,20 @@ variables at the top); the mobile menu is in [`assets/js/main.js`](assets/js/mai
 use `assets/img/ying-wang-480.jpg`; the full-size photo is only for social-sharing previews.
 
 Content rules:
-- Label projects as **Lab-led**, **Collaborative**, **Established program** or **Emerging
-  direction**. GBMI longitudinal genetics is collaborative; do not present it as lab-led.
+- State attribution in the wording, not with labels: "We developed…" (lab-led), "As part of
+  GBMI, we contribute…" (collaborative), "We are extending…" (future directions). GBMI
+  longitudinal genetics is collaborative; do not present it as lab-led. Do not describe planned
+  data access, cohorts or infrastructure as already in place.
 - The longitudinal PRS project links to its GitHub repository; do not link the phenome-derived
   PRS / social determinants preprint as if it were the longitudinal PRS manuscript.
 - Resources lists only publicly accessible links. Add GATE-GENE code once the repository is public.
-- Publications: reverse chronological; bold the PI; `*` marks corresponding authors (verified
-  from the journal or preprint page).
-- Keep the nav to seven items.
+- Publications: reverse chronological; bold lab members (PI and trainees); `*` (co-corresponding) and `†` (co-senior) go only on
+  lab members' names; other authors are not marked.
+- Keep the nav to eight items (Home plus seven sections). With more, raise the 980px
+  menu-collapse breakpoint in `style.css`.
+- When adding or renaming a page, update `sitemap.xml`.
+- `index.html` forwards old single-page anchors (`/#research`, `/#publications`, …) to the
+  matching pages; keep that map in step if pages are renamed.
 
 ## Planned updates
 

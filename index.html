@@ -17,6 +17,15 @@
   <meta name="twitter:card" content="summary" />
   <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg" />
   <link rel="stylesheet" href="assets/css/style.css" />
+  <script>
+    /* Old single-page links (e.g. /#publications) forward to the new pages. */
+    (function () {
+      var pages = { research: "research.html", people: "people.html", publications: "publications.html",
+                    resources: "resources.html", news: "news.html", join: "join.html", contact: "contact.html" };
+      var target = pages[location.hash.slice(1)];
+      if (target) location.replace(target);
+    })();
+  </script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -32,6 +41,7 @@
         <span></span><span></span><span></span>
       </button>
       <ul class="nav-menu" id="nav-menu">
+        <li><a href="index.html" aria-current="page">Home</a></li>
         <li><a href="research.html">Research</a></li>
         <li><a href="people.html">People</a></li>
         <li><a href="publications.html">Publications</a></li>
@@ -49,7 +59,7 @@
          Do NOT add the CRC title until it is formally announced. -->
     <aside class="announce" aria-label="Lab announcement">
       <div class="container">
-        <p><strong>Moving to Toronto:</strong> the Wang Lab joins the University of Toronto
+        <p><strong>Moving to Toronto:</strong> the Wang Lab will join the University of Toronto
           Scarborough in January 2027. <a href="join.html#toronto">Join us in Toronto</a>.</p>
       </div>
     </aside>
@@ -60,10 +70,10 @@
           <p class="eyebrow">Wang Lab · Statistical Genetics &amp; Computational Genomics</p>
           <h1>Understanding disease across populations and over&nbsp;time.</h1>
           <p class="lead">
-            We study how genetic and environmental factors shape disease susceptibility, onset and
-            progression across diverse populations. By integrating population-scale genomic,
-            multi-omic and longitudinal health data with statistical modeling and artificial
-            intelligence, we aim to advance biological discovery and equitable precision health.
+            We investigate how genetic and environmental factors shape human disease across diverse
+            populations and throughout the life course. By developing and applying statistical and AI
+            approaches to genomic, multi-omic and longitudinal health data, we seek to understand
+            disease mechanisms, improve risk prediction and advance equitable precision health.
           </p>
           <p class="pi-line">
             Led by <a href="people.html">Ying Wang, MD, PhD</a> · Department of Biomedical Informatics,
@@ -122,8 +132,8 @@
           <li>
             <a href="research-ai.html">
               <span class="theme-num">04</span>
-              <span class="theme-title">AI and data science for precision health</span>
-              <span class="theme-desc">Statistical learning and AI for dynamic, interpretable and generalizable disease prediction.</span>
+              <span class="theme-title">Dynamic prediction and AI for health</span>
+              <span class="theme-desc">Statistical learning and AI for predicting disease onset, progression and complications from genomic, molecular and clinical data.</span>
               <span class="theme-more" aria-hidden="true">Explore →</span>
             </a>
           </li>
@@ -137,24 +147,25 @@
         <div class="selected-grid">
           <article>
             <p class="sel-meta"><span class="badge">Preprint</span> medRxiv · 2026</p>
-            <h3><a href="publications.html#pub-gategene">Rare-variant associations vary across disease trajectories</a></h3>
+            <h3><a href="publications.html#pub-gategene">Rare-variant genetics of disease trajectories</a></h3>
             <p>GATE-GENE, a scalable gene-based time-to-event method, finds limited detectable
               sharing of rare-variant signals between disease onset and progression.
               <a href="https://gategene.org" target="_blank" rel="noopener">Results browser</a></p>
           </article>
           <article>
             <p class="sel-meta"><span class="badge badge-pub">Published</span> Nature Genetics · 2026</p>
-            <h3><a href="publications.html#pub-aou">Population diversity improves polygenic prediction</a></h3>
+            <h3><a href="publications.html#pub-aou">Diversity and scale improve polygenic prediction</a></h3>
             <p>In the <em>All of Us</em> Research Program, diversity and scale yield
               context-dependent gains, largest for underrepresented populations.</p>
           </article>
           <article>
             <p class="sel-meta"><span class="badge">Preprint</span> medRxiv · 2026</p>
-            <h3><a href="publications.html#pub-sdoh">Genetic risk depends on social context</a></h3>
+            <h3><a href="publications.html#pub-sdoh">Genetic risk in social and environmental context</a></h3>
             <p>Phenome-derived polygenic scores and social determinants of health jointly shape
               disease risk.</p>
           </article>
         </div>
+        <p class="more"><a href="publications.html">All publications →</a></p>
       </div>
     </section>
 
@@ -174,7 +185,7 @@
       <div class="container join-invite">
         <h2 id="join-h" class="section-title">Join the Wang Lab</h2>
         <p>We welcome graduate students, postdoctoral researchers and collaborators interested in
-          statistical genetics, computational genomics and precision health. The lab moves to the
+          statistical genetics, computational genomics and precision health. The lab will move to the
           University of Toronto Scarborough in January 2027.</p>
         <p><a class="btn btn-primary" href="join.html">Opportunities</a></p>
       </div>
