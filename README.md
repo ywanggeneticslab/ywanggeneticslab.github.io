@@ -38,8 +38,8 @@ Content rules:
 - The longitudinal PRS project links to its GitHub repository; do not link the phenome-derived
   PRS / social determinants preprint as if it were the longitudinal PRS manuscript.
 - Resources lists only publicly accessible links. Add GATE-GENE code once the repository is public.
-- Publications: reverse chronological; bold lab members (PI and trainees); `*` (co-corresponding) and `†` (co-senior) go only on
-  lab members' names; other authors are not marked.
+- Publications: reverse chronological; bold lab members (PI and trainees); `†` (senior/co-senior) goes only on lab members'
+  names; other authors are not marked. Corresponding authorship is not marked.
 - Keep the nav to eight items (Home plus seven sections). With more, raise the 980px
   menu-collapse breakpoint in `style.css`.
 - When adding or renaming a page, update `sitemap.xml`.
